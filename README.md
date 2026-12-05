@@ -75,6 +75,10 @@ If something breaks or you have a question, leave a comment on its itch page and
 - 1.0.1 - Demo: start screen with the controls and on-screen buttons (mouse and touch).
 - 1.0 - First release.
 
+## More free Godot 4 VFX
+
+The other free samples are listed in the [Free Godot 4 VFX](https://github.com/kai777123/godot-4-free-vfx) collection, and each one has its own repository, like this one.
+
 ## License
 
 MIT, like everything in this repository: see [LICENSE](../LICENSE). Use it in commercial or non-commercial projects, change it, ship it. `CREDITS.txt` lists where everything came from.
