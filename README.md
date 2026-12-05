@@ -79,6 +79,15 @@ If something breaks or you have a question, leave a comment on its itch page and
 
 The other free samples are listed in the [Free Godot 4 VFX](https://github.com/kai777123/godot-4-free-vfx) collection, and each one has its own repository, like this one.
 
+## Guides
+
+- [How to make a fire effect in Godot 4](https://kai777123.github.io/gennai-vfx/fire-effect-godot-4.html): a campfire in about 60 lines of GDScript, then torches, walls of fire and blue flames.
+- [How to make an explosion effect in Godot 4](https://kai777123.github.io/gennai-vfx/explosion-effect-godot-4.html): flash, fireball, smoke, dust ring and debris, and the timing between them.
+- [Burn any mesh in Godot 4](https://kai777123.github.io/gennai-vfx/vfx/burn-any-mesh-godot-4.html): with a demo that runs in the page.
+- [Blow up anything in Godot 4](https://kai777123.github.io/gennai-vfx/vfx/blow-up-anything-godot-4.html): with a demo that runs in the page.
+- [Why effects look different in Godot 4's Compatibility renderer and Web exports](https://kai777123.github.io/gennai-vfx/compatibility-renderer-vfx-godot-4.html): this sample runs on Forward+, Mobile and Compatibility, and this page shows what changes between them and why.
+- All guides and the full list of packs: [kai777123.github.io/gennai-vfx](https://kai777123.github.io/gennai-vfx/)
+
 ## License
 
 MIT, like everything in this repository: see [LICENSE](../LICENSE). Use it in commercial or non-commercial projects, change it, ship it. `CREDITS.txt` lists where everything came from.
